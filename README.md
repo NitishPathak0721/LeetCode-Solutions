@@ -92,6 +92,7 @@ Problems are organized topic-wise:
 | [0438-find-all-anagrams-in-a-string](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -137,6 +138,7 @@ Problems are organized topic-wise:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
