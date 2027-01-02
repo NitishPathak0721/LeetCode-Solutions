@@ -109,6 +109,7 @@ Problems are organized topic-wise:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0031-next-permutation](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/0031-next-permutation/) | Medium |
 | [0049-group-anagrams](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -140,6 +141,7 @@ Problems are organized topic-wise:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0031-next-permutation](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/0031-next-permutation/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/NitishPathak0721/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
